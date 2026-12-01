@@ -1,0 +1,13 @@
+{
+  "id": "Chips",
+  "name": "Chips",
+  "display_name": "Chips",
+  "author": ["Superb Thing"],
+  "description": "a mod that changes the filthy poker chips into ACTUAL CHIPS!!",
+  "prefix": "chop",
+  "main_file": "main.lua",
+  "priority":67,
+  "badge_colour": "009cfd",
+  "version": "0.0.infinity",
+  "dependencies": ["Steamodded (*)", "malverk"]
+}
